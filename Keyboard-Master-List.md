@@ -40,19 +40,12 @@
 | Inspect | i |
 | Accessibility | x |
 | Move | v |
-|  |  |
-|  |  |
-|  |  |
-[g]
-[i]
-[x]
-[v] Move
-[m]
-[p] Padding
-[a] Align
-[h] Hueshift
-[d] Shadow
-[p] Position
-[f] Typography
-[t] Text Editing
-[s] Search
+| Margin | m |
+| Padding | p |
+| Align | a |
+| Hueshift | h |
+| Shadow | d |
+| Position | l |
+| Typography | f |
+| Text Editing | t |
+| Search | s |
