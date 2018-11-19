@@ -52,3 +52,8 @@
 | Search | s |
 
 > Within each tool `shift+/` aka (?) a little trainer is available to help you learn how it works
+
+
+***
+
+todo: each tool's contextual modifiers/hotkeys/tricks
