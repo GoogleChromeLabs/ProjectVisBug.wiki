@@ -1,1 +1,9 @@
-TODO: have a single location to find all hotkeys. start with globals!
+# Global Hotkeys
+
+### All Tools
+[g] Guides
+[i] Inspect
+[x] Accessibility
+[v] Move
+[] 
+[] 
