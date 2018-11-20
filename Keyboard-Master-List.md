@@ -6,7 +6,7 @@
 | Feature  |  Command |
 |----------|---------:|
 | Clear selection |    esc |
-| Hide Toolbar | cmd+/ |
+| Hide Toolbar | cmd+/ or cmd+. |
 | Delete | delete |
 | Copy | cmd+c |
 | Cut | cmd+x |
