@@ -6,3 +6,4 @@ Welcome to the ProjectVisBug wiki!
 [Try Before You Buy in the Sandbox](https://visbug.page.link/sandbox)   
 [Gitter Chat](https://gitter.im/VisBug)  
 [VisBug 101](https://medium.com/dev-channel/visbug-101-749f26a485c8)  
+[DevTools Responsive Mode 101](https://developers.google.com/web/tools/chrome-devtools/device-mode/)  
