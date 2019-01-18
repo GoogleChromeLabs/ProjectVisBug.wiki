@@ -1,14 +1,26 @@
-Welcome to the ProjectVisBug wiki!
+Welcome to the Project VisBug wiki!
 
 ## Learn:
-[App: The Sandbox: Try before you buy](https://visbug.page.link/sandbox)   
-[Video: Chrome Dev Summit Keynote Demo](https://www.youtube.com/watch?v=zPHyxvPT0gg&feature=youtu.be&t=1374)  
-[Podcast: The Web Platform Podcast](https://thewebplatformpodcast.com/176-visbug)  
-[Podcast: JS Party](https://changelog.com/jsparty/53)  
-[Article: VisBug 101](https://medium.com/dev-channel/visbug-101-749f26a485c8)  
-[Article: DevTools Responsive Mode 101](https://developers.google.com/web/tools/chrome-devtools/device-mode/)  
+#### Play
+- [The Sandbox: Try before you buy](https://visbug.page.link/sandbox)   
+
+#### Videos
+- [Chrome Dev Summit Keynote Demo](https://www.youtube.com/watch?v=zPHyxvPT0gg&feature=youtu.be&t=1374)  
+- [VisBug Quick Start Tutorial Series](https://webdesign.tutsplus.com/courses/visbug-quick-start)  
+
+#### Podcasts
+- [The Web Platform Podcast](https://thewebplatformpodcast.com/176-visbug)  
+- [JS Party](https://changelog.com/jsparty/53)  
+- [Totally Toolsday](https://spec.fm/podcasts/toolsday/235982)  
+
+#### Articles
+- [VisBug 101](https://medium.com/dev-channel/visbug-101-749f26a485c8)  
+- [DevTools Responsive Mode 101](https://developers.google.com/web/tools/chrome-devtools/device-mode/)  
 
 ## Hack:
-[Download The Extension](https://visbug.page.link/extension)   
-[Gitter Chat](https://gitter.im/VisBug)   
-[Spectrum Forum](https://spectrum.chat/visbug)  
+#### Downloads
+- [The Extension](https://visbug.page.link/extension)   
+
+#### Community
+- [Gitter Chat](https://gitter.im/VisBug)   
+- [Spectrum Forum](https://spectrum.chat/visbug)  
