@@ -1,4 +1,6 @@
-Welcome to the Project VisBug wiki!
+Welcome!
+
+<br>
 
 ## Learn:
 #### Play
@@ -17,6 +19,8 @@ Welcome to the Project VisBug wiki!
 #### Articles
 - [VisBug 101](https://medium.com/dev-channel/visbug-101-749f26a485c8)  
 - [DevTools Responsive Mode 101](https://developers.google.com/web/tools/chrome-devtools/device-mode/)  
+
+<br><br>
 
 ## Hack:
 #### Downloads
