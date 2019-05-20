@@ -8,8 +8,7 @@ Writing a plugin for VisBug requires 2 things:
 ```js
 export const commands = []
 
-export default async function(selected) {
-  // selected is optional 
+export default async function({selected, query}) {
   // selected is a nodeList containing the elements currently selected with VisBug
 }
 ```
