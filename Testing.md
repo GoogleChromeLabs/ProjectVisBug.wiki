@@ -4,8 +4,8 @@
 
 ### Developing tests locally
 1. `npm i`
-1. `npm start` in terminal #1, spin up the local dev server so puppeteer has a site to load 
-1. `npm test:dev` will run tests in watch mode, contextually rerunning tests as they change
+1. `npm run test:server` in terminal #1, puppeteer expects a hosted site (test:server removes browsersync magic)
+1. `npm run test:dev` will run tests in watch mode, contextually rerunning tests as they change
 
 <br><br>
 
