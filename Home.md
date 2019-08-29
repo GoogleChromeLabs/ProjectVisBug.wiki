@@ -11,6 +11,7 @@ Welcome!
 - [VisBug Quick Start Tutorial Series](https://webdesign.tutsplus.com/courses/visbug-quick-start)  
 
 #### Podcasts
+- [Shoptalk Show](https://shoptalkshow.com/episodes/374/)
 - [The Web Platform Podcast](https://thewebplatformpodcast.com/176-visbug)  
 - [JS Party](https://changelog.com/jsparty/53)  
 - [Totally Toolsday](https://spec.fm/podcasts/toolsday/235982)  
