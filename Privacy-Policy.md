@@ -1,0 +1,1 @@
+VisBug does not save anything about your page or browsing session. It tracks nothing and takes nothing. No requests are made to outside services, the whole purpose is to simply let you see more about the html/css with a visual tool. 
