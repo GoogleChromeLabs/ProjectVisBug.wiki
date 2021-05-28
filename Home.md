@@ -10,7 +10,7 @@ Welcome!
 
 ## Learn:
 #### Play
-- [The Sandbox: Try before you buy](https://visbug.page.link/sandbox)   
+- [The Sandbox: Try before you buy](https://visbug.web.app)   
 
 #### Videos
 - [Chrome Dev Summit Keynote Demo](https://www.youtube.com/watch?v=zPHyxvPT0gg&feature=youtu.be&t=1374)  
@@ -22,6 +22,7 @@ Welcome!
 - [JS Party](https://changelog.com/jsparty/53)  
 - [Totally Toolsday](https://spec.fm/podcasts/toolsday/235982)  
 - [Google Design Method](http://googledesignmethod.libsyn.com/website/pqjptf1fp2ww)
+- [Smashing Magazine](https://www.smashingmagazine.com/2021/05/smashing-podcast-episode-37/)
 
 #### Articles
 - [VisBug 101](https://medium.com/dev-channel/visbug-101-749f26a485c8)  
@@ -30,3 +31,4 @@ Welcome!
 #### Community
 - [Gitter Chat](https://gitter.im/VisBug)   
 - [Spectrum Forum](https://spectrum.chat/visbug)  
+- [Slack](https://visbugworkspace.slack.com/)
